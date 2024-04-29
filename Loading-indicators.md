@@ -12,4 +12,4 @@ There are basically 3 approaches to loading indicators:
 
 - Interceptors: the least invasive option, you write no code to mark something as loading, you also have very little control, this does not scale at all and you will pay the price of the code you didn't write.
 
-- Controling loading indicators "manualy": maximum control, but you have to control everything. This can be aleviated with a simple service. This approach is outlined in [this file](../src/app/shared/services/loading.service.ts)
+- Controling loading indicators "manualy": maximum control, but you have to control everything. This can be aleviated with a simple service. This approach is outlined in [this file](https://github.com/lucasnbsb/AngularPatterns/blob/main/src/app/shared/services/loading.service.ts). 
